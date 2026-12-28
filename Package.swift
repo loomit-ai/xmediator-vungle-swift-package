@@ -8,8 +8,8 @@ let package = Package(
         .library(name: "XMediatorVungle", targets: ["XMediatorVungleTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", exact: "7.8.0"),
-        .package(url: "https://github.com/x3mads/xmediator-swift-package.git", .upToNextMajor(from: "1.145.0")),
+        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", exact: "7.8.1"),
+        .package(url: "https://github.com/x3mads/xmediator-swift-package.git", .upToNextMajor(from: "1.163.0")),
     ],
     targets: [
         .target(
@@ -24,8 +24,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "XMediatorVungle",
-            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorVungle/XMediatorVungle-7.8.0.0.zip",
-            checksum: "0b6388796aebdd8145460000e593bec458a8e83c008024217bdd655d3b96dfc7"
+            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorVungle/XMediatorVungle-7.8.1.0.zip",
+            checksum: "8682ca30645f63b39cd086c664cdbc4b499d8f4e3f65d1c22d1a7b64b42f6c74"
         ),
     ]
 )
